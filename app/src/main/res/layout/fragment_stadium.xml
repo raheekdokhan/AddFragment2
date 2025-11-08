@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <EditText
+        android:id="@+id/editTextTeamName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Team Name"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/editTextStadiumName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Stadium Name" />
+
+    <EditText
+        android:id="@+id/editTextStadiumLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Stadium Location"/>
+
+    <EditText
+        android:id="@+id/editTextStadiumCapacity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Stadium Capacity"
+        android:inputType="number"/>
+
+    <Button
+        android:id="@+id/buttonSubmit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"/>
+
+
+
+</LinearLayout>

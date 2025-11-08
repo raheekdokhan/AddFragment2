@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "956034148421",
+    "project_id": "addfragment289",
+    "storage_bucket": "addfragment289.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956034148421:android:81cd7a8d9283aef0805b2c",
+        "android_client_info": {
+          "package_name": "com.example.addfragment2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAu75lm5rN_UfqUeIgBAr0rNSKWRUOdfFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
